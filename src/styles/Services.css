@@ -1,0 +1,27 @@
+.service-card {
+  text-align: center;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(15, 76, 129, 0.14);
+}
+
+.service-icon {
+  width: 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 0.8rem;
+  border-radius: 50%;
+  background: #dbeafe;
+  color: #2563eb;
+  font-size: 1.2rem;
+}
+
+.service-btn {
+  margin-top: 0.8rem;
+}

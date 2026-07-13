@@ -1,0 +1,67 @@
+/* App styles */
+
+#center {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 32px 16px;
+  justify-content: center;
+}
+
+.hero {
+  position: relative;
+  width: 220px;
+  height: 220px;
+}
+
+.hero img {
+  display: block;
+}
+
+.hero .base {
+  border-radius: 12px;
+}
+
+.framework,
+.vite {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 56px;
+}
+
+.counter {
+  margin-top: 16px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(0,0,0,0.08);
+  background: transparent;
+  cursor: pointer;
+}
+
+.ticks {
+  height: 8px;
+}
+
+#next-steps {
+  display: flex;
+  justify-content: space-around;
+  padding: 24px 16px;
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+}
+
+.logo,
+.button-icon {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+#spacer {
+  height: 120px;
+}
